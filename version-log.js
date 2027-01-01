@@ -8,6 +8,8 @@ window.USEFUL_VERSION_LOG = {
       "notes": [
         "First release: melody in, four-part SATB hymn out",
         "Pick the chords by ear, then change any line or note",
+        "Every time signature, from 4/4 and 6/4 to 7/8 and 12/8, or write your own",
+        "34 hymns, carols and tunes to start from",
         "PDF, practice tracks, WAV, MIDI and MusicXML"
       ]
     }

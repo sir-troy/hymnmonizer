@@ -1,5 +1,5 @@
 TUNES
-Old Hundredth, Hymn to Joy, New Britain, Eventide, Greensleeves, Converse, Silent Night, Antioch and Jesus Loves Me, with their words, were all published before 1929 and are in the public domain.
+Old Hundredth, Hymn to Joy, New Britain, Eventide, Greensleeves, Converse, Silent Night, Antioch and Jesus Loves Me, with their words, were all published before 1929 and are in the public domain. The twenty-two hymns added in version 1.1 were published before 1929 too. Their melodies and words were taken from the Open Hymnal Project (http://openhymnal.org), which releases its scores to the public domain.
 Morning Song, Evening Prayer and Lantern Hymn were written for HymnMonizer. The harmonies are made by the app itself.
 
 CHOIR SOUND
